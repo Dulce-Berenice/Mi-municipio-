@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morelos, EdoMex </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Municipio de Morelos</h1>
+        <p>Estado de México | Tierra de Tradición</p>
+    </header>
+
+    <main id="contenido-principal">
+        <section class="card">
+            <h2>Información General</h2>
+            <p>Morelos es uno de los 125 municipios del Estado de México. Su cabecera es la localidad de <strong>San Bartolo Morelos</strong>. Es un lugar lleno de cultura, rodeado de valles y montañas.</p>
+            
+            <div class="media-container">
+                <img src="paisaje.jpg" alt="Paisaje de Morelos" class="img-fluid">
+                
+                <div class="video-box">
+                    <p><strong>🎬 Video del Municipio:</strong></p>
+                    <video controls>
+                        <source src="SAN_BARTOLO.mp4" type="video/mp4">
+                        Tu navegador no soporta videos.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <section class="botones-nav">
+            <button class="btn-historia" onclick="cambiarSeccion('historia')">Historia</button>
+            <button class="btn-clima" onclick="cambiarSeccion('clima')">Clima</button>
+            <button class="btn-pueblos" onclick="cambiarSeccion('pueblos')">Pueblos</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
