@@ -1,0 +1,100 @@
+/* Configuración General */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 0;
+    padding: 15px;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(to right, #2e7d32, #43a047);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+/* Tarjetas */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    border-top: 5px solid #2e7d32;
+}
+
+/* Imágenes y Video */
+.img-fluid {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin: 10px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+video {
+    width: 100%;
+    border-radius: 10px;
+    background: #000;
+}
+
+.video-box {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Navegación */
+.botones-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    border: none;
+    padding: 15px 5px;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.btn-historia { background-color: #fb8c00; }
+.btn-clima { background-color: #0288d1; }
+.btn-pueblos { background-color: #7b1fa2; }
+
+/* Estilos de la lista de pueblos */
+.pueblo-item {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.pueblo-item h3 {
+    margin: 0;
+    color: #7b1fa2;
+}
+
+.btn-volver {
+    background-color: #333;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Animación de entrada */
+#contenido-principal {
+    transition: opacity 0.4s ease;
+}
